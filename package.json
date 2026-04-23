@@ -1,0 +1,24 @@
+{
+  "name": "chavess",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "chavess": "tsx cli/src/index.ts",
+    "dev:daemon": "tsx server/src/index.ts",
+    "dev:mcp": "tsx packages/mcp-server/src/index.ts",
+    "dev:ui": "pnpm --filter @chavess/ui dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}

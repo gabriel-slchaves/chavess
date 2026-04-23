@@ -1,0 +1,16 @@
+{
+  "name": "@chavess/runner",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@chavess/db": "workspace:*",
+    "@chavess/shared": "workspace:*"
+  }
+}

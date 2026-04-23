@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "projectName": "Chavess",
+  "qualityGates": [
+    {
+      "name": "typecheck",
+      "command": "npm run typecheck"
+    },
+    {
+      "name": "test",
+      "command": "npm test"
+    }
+  ],
+  "defaultRun": {
+    "adapter": "process"
+  }
+}

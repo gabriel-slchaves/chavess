@@ -1,0 +1,22 @@
+{
+  "name": "@chavess/cli",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "chavess": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@chavess/ai-runtime": "workspace:*",
+    "@chavess/db": "workspace:*",
+    "@chavess/mcp-server": "workspace:*",
+    "@chavess/runner": "workspace:*",
+    "@chavess/server": "workspace:*",
+    "@chavess/shared": "workspace:*",
+    "commander": "^14.0.2"
+  }
+}

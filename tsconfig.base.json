@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "lib": ["ES2024", "DOM"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@chavess/shared": ["packages/shared/src/index.ts"],
+      "@chavess/db": ["packages/db/src/index.ts"],
+      "@chavess/runner": ["packages/runner/src/index.ts"],
+      "@chavess/ai-runtime": ["packages/ai-runtime/src/index.ts"],
+      "@chavess/mcp-server": ["packages/mcp-server/src/index.ts"],
+      "@chavess/server": ["server/src/index.ts"]
+    },
+    "types": ["node"]
+  }
+}
